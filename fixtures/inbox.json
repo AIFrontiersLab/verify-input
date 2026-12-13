@@ -1,0 +1,9 @@
+[
+  {"input":" R-101 ","currency":"USD","cents":1242},
+  {"input":" \t ","currency":"USD","cents":1800},
+  {"input":"R-102","currency":"USD","cents":550},
+  {"input":"R-103","currency":"USD","cents":1850},
+  {"input":"R-404","currency":"USD","cents":750},
+  {"currency":"EUR","cents":550},
+  {"input":"R-101","currency":"USD","cents":true}
+]

@@ -1,0 +1,5 @@
+[
+  {"input":"R-101","currency":"USD","cents":1242},
+  {"input":"R-102","currency":"EUR","cents":550},
+  {"input":"R-103","currency":"USD","cents":1800}
+]

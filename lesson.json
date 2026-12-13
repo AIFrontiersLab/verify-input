@@ -1,0 +1,17 @@
+{
+  "id": "tool-contracts-01-required-input",
+  "title": "Invoke a typed tool with a required input check",
+  "objective": "Before you invoke a typed tool, apply this check. Require a nonblank input string. On failure, request missing input.",
+  "scenario": "An expense agent exchanges structured requests and results with a receipt tool. The next requested operation is to invoke a typed tool.",
+  "family": "tool-contracts",
+  "difficulty": "foundation",
+  "prerequisites": [
+    "route-skill"
+  ],
+  "decision": {
+    "operation": "invoke a typed tool",
+    "guard": "required-input",
+    "field": "input_present",
+    "recovery": "request missing input"
+  }
+}

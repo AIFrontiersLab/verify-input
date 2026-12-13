@@ -1,0 +1,5 @@
+[
+  {"key":"R-101","merchant":"Juniper Stationery","currency":"USD","items":[800,350],"tax":92,"total":1242},
+  {"key":"R-102","merchant":"Linden Tram","currency":"EUR","items":[275,275],"tax":0,"total":550},
+  {"key":"R-103","merchant":"Cloud Pier Cafe","currency":"USD","items":[1295,400],"tax":105,"total":1800}
+]
